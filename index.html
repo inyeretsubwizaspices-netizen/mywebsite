@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Development Practical</title>
+    <!-- TASK 3: external CSS linked -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- semantic header with site title and navigation -->
+    <header>
+        <h1 id="mainTitle">My Web Development Practical</h1>   <!-- ID selector #mainTitle used -->
+        <nav class="menu">                                      <!-- class selector .menu used -->
+            <ul>
+                <li><a href="index.html" class="active">🏠 home (index)</a></li>
+                <li><a href="contact.html">📬 contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- TASK 1: personal introduction with <br> and <hr> -->
+        <section class="intro-section highlight">               <!-- .highlight class also used -->
+            <h1>Hello, I'm SPICES👅</h1>                            <!-- main heading (h1) -->
+            <p>
+                I'm a computer science student passionate about clean code and user experience.<br>
+                I started coding five years ago with Python, and since then I've built small games,
+                automation scripts, and static websites. Outside of tech I enjoy hiking and jazz music.
+            </p>
+            <hr>                                                 <!-- horizontal rule -->
+            <p>
+                Web development fascinates me because it combines logical thinking with creative design.<br>
+                The idea that I can build something that people all over the world can interact with is
+                truly empowering. I'm currently diving deep into semantic HTML, advanced CSS, and vanilla JavaScript.
+            </p>
+        </section>
+
+        <!-- TASK 2: Lists, Table & Media -->
+        <article>
+            <!-- unordered list: 3 favorite websites -->
+            <section>
+                <h2>📌 three favourite websites</h2>
+                <ul>
+                    <li><a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs</a></li>
+                    <li><a href="https://css-tricks.com/" target="_blank">CSS-Tricks</a></li>
+                    <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+                </ul>
+            </section>
+
+            <!-- ordered list: 5 programming languages -->
+            <section>
+                <h2>💻 programming languages i use (ordered)</h2>
+                <ol>
+                    <li>JavaScript / TypeScript</li>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>C#</li>
+                    <li>PHP</li>
+                </ol>
+            </section>
+
+            <!-- table 3x3 with thead/tbody -->
+            <section>
+                <h2>📊 current grades (table)</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Teacher</th>
+                            <th>Marks</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Web development</td>
+                            <td>UWABERA</td>
+                            <td>94</td>
+                        </tr>
+                        <tr>
+                            <td>Database systems</td>
+                            <td>TELESPHORE</td>
+                            <td>88</td>
+                        </tr>
+                        <tr>
+                            <td>Algorithms</td>
+                            <td>CEDRICK</td>
+                            <td>91</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- media: image + hyperlink + video inside figure/figcaption -->
+            <section>
+                <h2>🎬 media example</h2>
+                <!-- image with alt, wrapped in figure -->
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=300" 
+                         alt="laptop on desk with code on screen" 
+                         style="max-width:100%; border-radius: 8px;">
+                    <figcaption>Fig.1 – my workspace vibe</figcaption>
+                </figure>
+
+                <!-- external hyperlink -->
+                <p>📎 useful resource: 
+                    <a href="https://www.w3schools.com/" target="_blank" class="external-link">W3Schools (external)</a>
+                </p>
+
+                <!-- video element (uses .mp4 from a free public domain) -->
+                <figure>
+                    <video controls width="300" poster="https://images.unsplash.com/photo-1526925534032-69e4d3c501b5?w=300">
+                        <source src="https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4" type="video/mp4">
+                        your browser does not support the video tag.
+                    </video>
+                    <figcaption>Fig.2 – big buck bunny (sample video)</figcaption>
+                </figure>
+            </section>
+        </article>
+
+        <!-- TASK 5: JavaScript interactive area (three features implemented) -->
+        <section class="js-playground">
+            <h2>✨ JavaScript interactivity</h2>
+
+            <!-- 1) button click alert -->
+            <button id="alertBtn" class="interactive-btn">click for alert</button>
+
+            <!-- 2) change text when button clicked -->
+            <p id="changeableText">this text will change when you click the button below.</p>
+            <button id="changeTextBtn" class="interactive-btn">change text</button>
+
+            <!-- 3) change background color -->
+            <button id="colorBtn" class="interactive-btn">change bg color</button>
+
+            <!-- 4) display current date & time (extra) -->
+            <p><strong>current date/time:</strong> <span id="dateTimeSpan"></span></p>
+            <button id="showDateTimeBtn" class="interactive-btn">refresh date/time</button>
+
+            <!-- 5) toggle light/dark mode (extra) and show/hide section (the whole js-playground) -->
+            <button id="toggleDarkBtn" class="interactive-btn">🌓 toggle dark mode</button>
+            <button id="hideShowBtn" class="interactive-btn">hide / show this section</button>
+        </section>
+    </main>
+
+    <!-- semantic footer -->
+    <footer>
+        <p>© 2025 Alex — practical project for web development. <br> <span class="highlight">#semantic #cssSpecificity #js</span></p>
+    </footer>
+
+    <!-- external JavaScript (same for both pages) -->
+    <script src="script.js"></script>
+</body>
+</html>
