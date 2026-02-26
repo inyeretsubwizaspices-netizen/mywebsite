@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Development Practical - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="mainTitle">📬 contact me</h1>           <!-- same ID used -->
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">🏠 home (index)</a></li>
+                <li><a href="contact.html" class="active">📬 contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- TASK 4: Form with validation (external js) -->
+        <section class="form-section highlight">
+            <h2>send a message</h2>
+            <form id="contactForm" action="#" method="post">
+                <p>
+                    <label for="fullname">Full name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="e.g. Alex Johnson">
+                </p>
+                <p>
+                    <label for="email">Email address:</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com">
+                </p>
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="5" cols="40" placeholder="your message..."></textarea>
+                </p>
+                <p>
+                    <button type="submit" id="submitBtn" class="interactive-btn">✉️ submit form</button>
+                </p>
+            </form>
+            <p id="formFeedback" style="min-height: 1.5em;"></p>  <!-- optional feedback area -->
+        </section>
+
+        <!-- also include the same js playground to meet "at least 3" on both pages? 
+             but the spec says implement at least 3 features (we already have many in script.js)
+             we add the toggle and show/hide here too to be consistent -->
+        <section class="js-playground">
+            <h2>✨ JavaScript demo (same on contact)</h2>
+            <button id="alertBtn" class="interactive-btn">click for alert</button>
+            <p id="changeableText">this text will change when you click the button below.</p>
+            <button id="changeTextBtn" class="interactive-btn">change text</button>
+            <button id="colorBtn" class="interactive-btn">change bg color</button>
+            <p><strong>current date/time:</strong> <span id="dateTimeSpan"></span></p>
+            <button id="showDateTimeBtn" class="interactive-btn">refresh date/time</button>
+            <button id="toggleDarkBtn" class="interactive-btn">🌓 toggle dark mode</button>
+            <button id="hideShowBtn" class="interactive-btn">hide / show this section</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 SPICES👅 — <span class="highlight">contact page with validation</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
