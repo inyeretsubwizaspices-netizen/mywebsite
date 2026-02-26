@@ -1,0 +1,208 @@
+/* style.css - mature palette, clean, professional.
+   specificity order demonstrated: ID > class > element */
+
+/* -------------------- GLOBAL / ELEMENT SELECTORS -------------------- */
+body {
+    background-color: #f4f7fb;      /* soft off-white background */
+    font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+    color: #2c3e50;                 /* dark slate text color */
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* element selector (p, h1) */
+p {
+    margin-bottom: 1em;
+    color: #2c3e50;
+}
+
+h1 {
+    border-bottom: 2px solid #a0c4e2;
+    padding-bottom: 8px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+}
+
+/* ID selector (#mainTitle) – high specificity */
+#mainTitle {
+    color: #1e3f5e;                 /* deep navy */
+    font-size: 2.2rem;
+    text-shadow: 1px 1px 0 rgba(0,0,0,0.05);
+    /* ID overrides any class or element styles */
+}
+
+/* class selector (.menu) */
+.menu {
+    background-color: #e9edf2;       /* subtle grey-blue */
+    padding: 0.8rem 1.5rem;
+    border-radius: 40px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.02);
+}
+
+/* descendant selector (nav ul li) */
+nav ul li {
+    display: inline-block;
+    margin-right: 2rem;
+    font-weight: 500;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #2c3e50;
+    padding: 0.4rem 0.8rem;
+    border-radius: 30px;
+    transition: background-color 0.2s ease;
+}
+
+/* pseudo-class (a:hover) */
+nav ul li a:hover {
+    background-color: #cbd5e1;
+    color: #0b1e2b;
+}
+
+nav ul li a.active {
+    background-color: #a0c4e2;
+    color: #1e3f5e;
+    font-weight: 600;
+}
+
+/* additional class .highlight (used in sections) */
+.highlight {
+    background-color: #e6f0fa;
+    padding: 1rem 1.5rem;
+    border-left: 6px solid #4a7a9c;
+    border-radius: 0 16px 16px 0;
+    margin: 1.5rem 0;
+}
+
+/* -------------------- TABLE STYLING -------------------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;      /* borders */
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #dce9f2;
+    font-weight: 600;
+    color: #1e3f5e;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* -------------------- BUTTON STYLES & HOVER EFFECTS -------------------- */
+.interactive-btn {
+    background-color: #3b6e9c;       /* classy blue */
+    border: none;
+    color: white;
+    padding: 10px 22px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    border-radius: 40px;
+    cursor: pointer;
+    margin: 0.5rem 0.5rem 0.5rem 0;
+    box-shadow: 0 2px 6px rgba(0,60,100,0.15);
+    transition: background-color 0.2s, transform 0.1s, box-shadow 0.2s;
+}
+
+/* pseudo-class (button:hover) */
+.interactive-btn:hover {
+    background-color: #22577a;
+    box-shadow: 0 8px 14px rgba(27, 55, 85, 0.2);
+    transform: scale(1.02);
+}
+
+/* additional hover effect on external links */
+a:hover {
+    color: #1e5f7a;
+    text-decoration: underline wavy #8ab3cf 1px;
+}
+
+/* -------------------- FORM STYLING (contact page) -------------------- */
+form {
+    background: white;
+    padding: 2rem;
+    border-radius: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+    max-width: 550px;
+}
+
+input, textarea {
+    border: 1px solid #bdc9d6;
+    border-radius: 30px;
+    padding: 12px 18px;
+    width: 90%;
+    font-family: inherit;
+    background-color: #fdfdfd;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+input:focus, textarea:focus {
+    border-color: #4a7a9c;
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(74, 122, 156, 0.15);
+}
+
+label {
+    font-weight: 600;
+    color: #1e3f5e;
+}
+
+/* -------------------- FOOTER & MISC -------------------- */
+footer {
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #4f6479;
+    border-top: 1px solid #d3dfea;
+    padding-top: 1.5rem;
+    text-align: center;
+}
+
+/* ---- demonstration of specificity order: ID overriding class ---- */
+#mainTitle {
+    color: #10344b;               /* ID wins over .menu or h1 */
+    font-size: 2.3rem;
+}
+
+/* but class .menu also has styles, they combine, no conflict */
+.menu {
+    border-bottom: 2px solid #b3c7db;  /* added decoration */
+}
+
+/* descendant selector used again */
+.js-playground button {
+    border-radius: 9999px;        /* round buttons – just for fun */
+}
+
+/* ---- light/dark mode toggle will be handled via js (extra) ---- */
+.dark-mode {
+    background-color: #1f2a36;
+    color: #e7eef5;
+}
+.dark-mode p,
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode li,
+.dark-mode table,
+.dark-mode figcaption {
+    color: #d4e2f0;
+}
+.dark-mode .menu {
+    background-color: #2e3d4e;
+}
+.dark-mode a {
+    color: #b5d6f0;
+}
